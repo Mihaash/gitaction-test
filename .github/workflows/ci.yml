@@ -6,7 +6,7 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-lates
+    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout Code
@@ -16,7 +16,10 @@ jobs:
         run: echo "Build successful"
 
       - name: Test
-        run: echo "Test successful"
+        run: |
+          echo "Running tests..."
+          echo "ERROR: Unit test failed"
+          exit 1
 
       - name: Deploy
         run: echo "Deployment successful"
