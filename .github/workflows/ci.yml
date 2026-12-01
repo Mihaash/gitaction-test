@@ -21,6 +21,5 @@ jobs:
           echo "ERROR: Unit test failed"
           exit 1
 
-
       - name: Deploy
         run: echo "Deployment successful"
