@@ -14,7 +14,6 @@ jobs:
 
       - name: Build
         run: echo "Build successful"
-
       - name: Test
         run: |
           echo "Running tests..."
